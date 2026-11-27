@@ -1,3 +1,7 @@
+[简体中文](README.md) | **English**
+
+---
+
 ## 1.0.15 Developer Credit
 
 Added “Developed by SNKWZ” to the bottom of the main application window.

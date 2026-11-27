@@ -1,3 +1,7 @@
+**简体中文** | [English](README_EN.md)
+
+---
+
 ## 1.0.15 开发者署名
 
 软件主界面底部加入“Developed by SNKWZ”。
